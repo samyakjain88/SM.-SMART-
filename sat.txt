@@ -1,0 +1,25 @@
+┌───────────────────────────────────────────────────────────────────────────┐
+│                         AUTH & ONBOARDING GATE                            │
+│   ┌──────────────────────┐         ┌───────────────────────────────────┐  │
+│   │   Welcome & Sign-In  │ ──────▶ │   First-Time Profile Setup        │  │
+│   │  (Google One-Tap)    │  new    │  (@handle, Name, Bio, Avatar)     │  │
+│   └──────────────────────┘  user   └─────────────────┬─────────────────┘  │
+└──────────────────────────────────────────────────────┼────────────────────┘
+                                                       ▼
+┌───────────────────────────────────────────────────────────────────────────┐
+│                        MAIN SHELL (5 PRIMARY TABS)                        │
+│                                                                           │
+│  [ Home ]        [ Search ]       [ + Create ]     [ Alerts ]   [ Profile]│
+│     │                │                  │              │            │     │
+│     ├─ Stories Bar   ├─ User Search     ├─ Photo Post  ├─ Unread    ├─ Own│
+│     │  └─ Story      ├─ Suggested       ├─ Video URL   │  Feed      │ Grid│
+│     │     Viewer     │  Creators        │  + Thumbnail ├─ Tap to    ├─Edit│
+│     ├─ Feed Stream   └─ Explore Grid    └─ 24h Story   │  Deep-Link │ Prof│
+│     ├─ Comments Sheet                                  └─ Mark Read └─Out │
+│     └─ Top Bar DM Icon ──▶ [ Inbox ] ──▶ [ Private Chat Thread ]          │
+│                                                                           │
+│  Any tapped username/avatar anywhere ──▶ [ Public User Profile ]          │
+│                                           ├─ Follow / Unfollow            │
+│                                           ├─ Message (opens Chat Thread)  │
+│                                           └─ User's Posts & Videos Grid   │
+└───────────────────────────────────────────────────────────────────────────┘
